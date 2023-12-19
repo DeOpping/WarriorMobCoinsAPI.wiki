@@ -14,20 +14,21 @@ dependencies {
 ```
 Otherwise, if you're using maven, add this to your pom.xml:
 ```xml
-    <repositories>
-        <repository>
-            <id>jitpack</id>
-            <url>https://jitpack.io</url>
-        </repository>
-    </repositories>
+<repositories>
+    <repository>
+        <id>jitpack</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
 
-    <dependencies>
-        <dependency>
-            <groupId>dev.paracausal</groupId>
-            <artifactId>WarriorMobCoinsAPI</artifactId>
-            <version>{version}</version>
-            <scope>provided</scope>
-        </dependency>
+<dependencies>
+    <dependency>
+        <groupId>dev.paracausal</groupId>
+        <artifactId>WarriorMobCoinsAPI</artifactId>
+        <version>{version}</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 ```
 Lastly, modify your plugin.yml to add WarriorMobCoins as a dependency or soft-dependency!
 ```yml
